@@ -66,14 +66,19 @@
 .search-form input {
   height: 100%;
   padding: 0 10px;
-  /* border: 1px solid black; */
   border: 1px solid lightgray;
   border-radius: 8px 0 0 8px;
   outline: none;
 }
 
 .search-form input:focus {
-  border-color: #4e75ff;
+  border-top: 2px solid #4e75ff;
+  border-left: 2px solid #4e75ff;
+  border-bottom: 2px solid #4e75ff;
+}
+
+.search-form:has(input:focus) {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
 }
 
 .search-form button {
@@ -143,4 +148,29 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.load-more-btn {
+  margin: 0 auto 15px;
+  padding: 10px 10px;
+  display: flex;
+  color: #fff;
+  background-color: #4e75ff;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  transition: opacity 250ms ease;
+  position: relative;
+}
+
+.load-more-btn:hover {
+  background-color: #6c8cff;
+}
+
+/* Скрытое состояние */
+.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }

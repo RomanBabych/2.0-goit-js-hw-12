@@ -1,5 +1,6 @@
 const loaderEl = document.querySelector('.loader');
 const galleryEl = document.querySelector('.gallery');
+export const loadMoreBtn = document.querySelector('.load-more-btn');
 
 export const createGallery = images => {
   return images
@@ -53,4 +54,12 @@ export const showLoader = () => {
 
 export const hideLoader = () => {
   loaderEl.classList.add('is-hidden');
+};
+
+export const showLoadMoreButton = () => {
+  loadMoreBtn.classList.remove('is-hidden');
+};
+
+export const hideLoadMoreButton = () => {
+  loadMoreBtn.classList.add('is-hidden');
 };
